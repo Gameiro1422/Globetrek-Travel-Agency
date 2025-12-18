@@ -1,0 +1,129 @@
+
+/* Centralizar o menu */
+header {
+  width: 100%;
+  text-align: center; /* Alinha o texto e links no centro */
+  margin: 20px 0; /* Espaçamento acima e abaixo */
+  font-size: 1rem;
+  font-family: Arial, sans-serif;
+}
+
+header a {
+  text-decoration: none;
+  color: #007BFF; /* Cor dos links */
+  margin: 0 10px; /* Espaçamento entre os links */
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+header a:hover {
+  color: #0056b3; /* Cor ao passar o mouse */
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Centraliza horizontalmente */
+  justify-content: center; /* Centraliza verticalmente */
+  min-height: 100vh;
+}
+
+form {
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  padding: 2rem;
+  max-width: 400px;
+  width: 100%;
+  box-sizing: border-box;
+  margin-top: 20px;
+}
+
+form label {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+form input[type="text"],
+form input[type="password"],
+form input[type="file"],
+form input[type="submit"] {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+form input[type="file"] {
+  padding: 0;
+}
+
+form input[type="submit"] {
+  background-color: #007BFF;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+}
+
+form input[type="submit"]:hover {
+  background-color: #0056b3;
+}
+
+form p {
+  color: red;
+  font-size: 0.9rem;
+}
+
+form p.blue {
+  color: blue;
+}
+
+form input:focus {
+  outline: none;
+  border-color: #007BFF;
+  box-shadow: 0 0 4px rgba(0, 123, 255, 0.25);
+}
+
+form input[type="file"]::-webkit-file-upload-button {
+  background-color: #007BFF;
+  color: white;
+  border: none;
+  padding: 10px;
+  font-size: 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+form input[type="file"]::-webkit-file-upload-button:hover {
+  background-color: #0056b3;
+}
+
+form h2 {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  font-size: 1.5rem;
+  color: #007BFF;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  form {
+    padding: 1.5rem;
+  }
+
+  form h2 {
+    font-size: 1.25rem;
+  }
+}

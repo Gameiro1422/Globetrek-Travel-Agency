@@ -1,0 +1,3 @@
+goodies/ConfigApp.php
+.DS_Store
+Thumbs.db
